@@ -1,0 +1,30 @@
+1. global
+
+global.nama = "NodeJS";
+
+console.log(global.nama); // NodeJS
+
+2. console
+
+console.log("Halo dari Node.js");
+
+3. process
+
+console.log(process.platform); // e.g., 'darwin', 'win32', 'linux'
+
+4. setTimeout(), setInterval(), clearTimeout(), clearInterval()
+
+setTimeout(() => {
+  console.log("Halo setelah 2 detik");
+}, 2000);
+
+5. buffer
+
+setTimeout(() => {
+  console.log("Halo setelah 2 detik");
+}, 2000);
+
+6. require
+
+require('./utils');     // file ada di folder yang sama
+require('../config');   // file ada di folder atas
